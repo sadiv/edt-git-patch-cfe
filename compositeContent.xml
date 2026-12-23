@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <repository name='EDT Patch Builder' type='org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository' version='1.0.0'>
   <properties size='1'>
-    <property name='p2.timestamp' value='1798038302955'/>
+    <property name='p2.timestamp' value='1798038904890'/>
   </properties>
   <children size='1'>
     <child location='2026.1'/>
